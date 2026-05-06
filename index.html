@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Prof. Ozi | محفظة الأعمال - أنظمة ذكية</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: radial-gradient(circle at 20% 30%, #0a0a2a, #010105);
+            font-family: 'Segoe UI', 'Cairo', system-ui, -apple-system;
+            color: #e2e8f0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+        /* Header */
+        .header {
+            background: rgba(15, 25, 45, 0.85);
+            backdrop-filter: blur(20px);
+            border-radius: 45px;
+            padding: 30px;
+            margin-bottom: 25px;
+            text-align: center;
+            border: 1px solid #c084fc;
+        }
+        .header h1 {
+            font-size: 48px;
+            background: linear-gradient(135deg, #c084fc, #fbbf24);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .header .title {
+            font-size: 20px;
+            color: #94a3b8;
+            margin-top: 10px;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .contact-info span {
+            background: #4f46e5;
+            padding: 5px 15px;
+            border-radius: 30px;
+            font-size: 14px;
+        }
+        /* أقسام */
+        .section {
+            background: rgba(10, 15, 35, 0.75);
+            backdrop-filter: blur(12px);
+            border-radius: 30px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border: 1px solid #4f46e5;
+        }
+        .section h2 {
+            color: #fbbf24;
+            border-right: 4px solid #fbbf24;
+            padding-right: 15px;
+            margin-bottom: 20px;
+        }
+        /* شبكة المشاريع */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 20px;
+        }
+        .project-card {
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 24px;
+            padding: 20px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+        .project-card:hover {
+            border-color: #fbbf24;
+            transform: translateY(-5px);
+        }
+        .project-icon {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        .project-title {
+            font-size: 22px;
+            font-weight: bold;
+            color: #c084fc;
+            margin-bottom: 10px;
+        }
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 12px 0;
+        }
+        .tech-tag {
+            background: #4f46e5;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+        .project-value {
+            color: #fbbf24;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        /* العروض */
+        .offers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .offer-card {
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 24px;
+            padding: 20px;
+            border: 1px solid #334155;
+        }
+        .offer-price {
+            font-size: 28px;
+            color: #fbbf24;
+            font-weight: bold;
+            margin: 15px 0;
+        }
+        /* جدول المهارات */
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .skills-table td {
+            padding: 12px;
+            border-bottom: 1px solid #334155;
+        }
+        .skills-table td:first-child {
+            font-weight: bold;
+            color: #c084fc;
+            width: 150px;
+        }
+        /* خطة العمل */
+        .timeline {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .timeline-item {
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+        .timeline-week {
+            background: #4f46e5;
+            padding: 8px 15px;
+            border-radius: 30px;
+            font-weight: bold;
+            min-width: 100px;
+            text-align: center;
+        }
+        /* footer */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+        }
+        .btn {
+            background: #4f46e5;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 40px;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+            margin: 5px;
+        }
+        .btn-danger {
+            background: #dc2626;
+        }
+        @media (max-width: 768px) {
+            .header h1 { font-size: 32px; }
+            .timeline-item { flex-direction: column; }
+            .timeline-week { width: fit-content; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- الهيدر -->
+    <div class="header">
+        <h1>🧙 Prof. Ozi</h1>
+        <div class="title">مطور أنظمة ذكية | واجهات تفاعلية | خوادم خلفية</div>
+        <div class="contact-info">
+            <span>📧 prof.ozi@supreme.dev</span>
+            <span>📍 مستقل - خمسات - Upwork</span>
+        </div>
+    </div>
+
+    <!-- المهارات -->
+    <div class="section">
+        <h2>⚡ المهارات التقنية</h2>
+        <table class="skills-table">
+            <tr><td>🎨 Frontend</td><td>HTML5, CSS3, JavaScript, Responsive Design, RTL</td></tr>
+            <tr><td>⚙️ Backend</td><td>Node.js, Express, REST APIs, File System DB</td></tr>
+            <tr><td>🗄️ قواعد البيانات</td><td>JSON, LocalStorage, SQL (أساسيات)</td></tr>
+            <tr><td>🛠️ أدوات</td><td>Git, VS Code, Chrome DevTools, Postman</td></tr>
+            <tr><td>🧠 التخصص</td><td>لوحات التحكم، أنظمة المحاكاة، الأتمتة، القشرة الذكية</td></tr>
+        </table>
+    </div>
+
+    <!-- المشاريع -->
+    <div class="section">
+        <h2>🏆 المشاريع المنفذة</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-icon">🚀</div>
+                <div class="project-title">Ozi Supreme</div>
+                <div>غرفة القيادة المطلقة - نظام تحكم ذكي متكامل</div>
+                <div class="project-tech">
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Express</span>
+                    <span class="tech-tag">JS</span>
+                </div>
+                <div>✅ تسجيل دخول ✅ قاعدة بيانات ✅ درع أمان ✅ قشرة أوامر</div>
+                <div class="project-value">💰 القيمة: 300-500 دولار</div>
+            </div>
+            <div class="project-card">
+                <div class="project-icon">🤖</div>
+                <div class="project-title">Android 16</div>
+                <div>النموذج الخارق - محاكاة ذكاء اصطناعي</div>
+                <div class="project-tech">
+                    <span class="tech-tag">HTML/CSS</span>
+                    <span class="tech-tag">JS</span>
+                    <span class="tech-tag">LocalStorage</span>
+                </div>
+                <div>✅ اختراق وهمي ✅ ذاكرة تكيفية ✅ وكلاء ذكاء</div>
+                <div class="project-value">💰 القيمة: 150-300 دولار</div>
+            </div>
+            <div class="project-card">
+                <div class="project-icon">🔧</div>
+                <div class="project-title">Backend API</div>
+                <div>خادم خلفي متكامل مع قاعدة بيانات JSON</div>
+                <div class="project-tech">
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Express</span>
+                    <span class="tech-tag">REST</span>
+                </div>
+                <div>✅ مستخدمين ✅ أرباح ✅ هجمات ✅ أوامر</div>
+                <div class="project-value">💰 القيمة: 200-400 دولار</div>
+            </div>
+            <div class="project-card">
+                <div class="project-icon">💻</div>
+                <div class="project-title">القشرة الذكية</div>
+                <div>واجهة أوامر تفاعلية تشبه الطرفية</div>
+                <div class="project-tech">
+                    <span class="tech-tag">JS</span>
+                    <span class="tech-tag">Fetch API</span>
+                </div>
+                <div>✅ أوامر حقيقية ✅ سهل التوسع ✅ متجاوب</div>
+                <div class="project-value">💰 القيمة: 80-150 دولار</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- عروض الأسعار -->
+    <div class="section">
+        <h2>💰 عروض الأسعار</h2>
+        <div class="offers-grid">
+            <div class="offer-card">
+                <div>🎛️ لوحة تحكم ذكية كاملة</div>
+                <div class="offer-price">350$</div>
+                <div>تسجيل دخول، إحصائيات، أتمتة، قشرة أوامر، قاعدة بيانات</div>
+                <div>📦 تسليم: 7 أيام</div>
+            </div>
+            <div class="offer-card">
+                <div>🔄 تحويل نظام إداري إلى واجهة عصرية</div>
+                <div class="offer-price">200$+</div>
+                <div>تصميم متجاوب، رسوم بيانية، تكامل مع APIs</div>
+                <div>📦 حسب عدد الشاشات</div>
+            </div>
+            <div class="offer-card">
+                <div>🧪 نموذج أولي (MVP) لشركتك</div>
+                <div class="offer-price">150-500$</div>
+                <div>تصميم عصري، وظائف أساسية، جاهز للعرض</div>
+                <div>📦 حسب التعقيد</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- خطة العمل -->
+    <div class="section">
+        <h2>📈 خطة العمل المقترحة</h2>
+        <div class="timeline">
+            <div class="timeline-item"><div class="timeline-week">الأسبوع الأول</div><div>📝 تسجيل في منصات العمل الحر + تجهيز الملف الشخصي</div></div>
+            <div class="timeline-item"><div class="timeline-week">الأسبوع الثاني</div><div>📨 تقديم 5 عروض احترافية على مشاريع حقيقية</div></div>
+            <div class="timeline-item"><div class="timeline-week">الأسبوع الثالث</div><div>💻 تنفيذ أول مشروع وتسليمه</div></div>
+            <div class="timeline-item"><div class="timeline-week">الأسبوع الرابع</div><div>⭐ توثيق المشروع وتوسيع المحفظة</div></div>
+        </div>
+    </div>
+
+    <!-- أزرار -->
+    <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+        <button class="btn" onclick="window.print()">🖨️ طباعة المحفظة PDF</button>
+        <button class="btn btn-danger" onclick="copyPortfolio()">📋 نسخ نص المحفظة</button>
+    </div>
+
+    <div class="footer">
+        🧙 Prof. Ozi | جميع المشاريع قابلة للتنفيذ فوراً | واقع مش خيال
+    </div>
+</div>
+
+<script>
+    function copyPortfolio() {
+        let text = "Prof. Ozi - محفظة الأعمال\n";
+        text += "التخصص: تطوير أنظمة ذكية، واجهات تفاعلية، خوادم خلفية\n";
+        text += "المهارات: HTML, CSS, JS, Node.js, Express, REST APIs, LocalStorage\n\n";
+        text += "المشاريع:\n";
+        text += "1. Ozi Supreme - نظام تحكم ذكي (300-500$)\n";
+        text += "2. Android 16 - محاكاة ذكاء اصطناعي (150-300$)\n";
+        text += "3. Backend API - خادم خلفي متكامل (200-400$)\n";
+        text += "4. القشرة الذكية - واجهة أوامر تفاعلية (80-150$)\n\n";
+        text += "عروض الأسعار: لوحة تحكم 350$ | تحويل نظام إداري 200$+ | MVP 150-500$\n";
+        text += "للتواصل: prof.ozi@supreme.dev";
+        
+        navigator.clipboard.writeText(text).then(() => {
+            alert("✅ تم نسخ نص المحفظة إلى الحافظة");
+        });
+    }
+</script>
+</body>
+</html>
